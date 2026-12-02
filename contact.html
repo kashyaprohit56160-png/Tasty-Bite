@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - TastyBite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">🍽️ TastyBite</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart <span id="cartCount">0</span></a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+    <a href="admin.html">Admin</a>
+    
+  </nav>
+</header>
+
+<div class="container">
+  <h1>Contact Us</h1>
+  <p>Book a table, give feedback, or ask anything</p>
+
+  <div class="menu-grid">
+    <div class="card">
+      <h3>📍 Address</h3>
+      <p>TastyBite Restaurant,<br>CG Road, Ahmedabad,<br>Gujarat - 380009</p>
+    </div>
+    <div class="card">
+      <h3>📞 Contact</h3>
+      <p>Phone: +91 98765 43210<br>WhatsApp: +91 98765 43210<br>Email: hello@tastybites.com</p>
+    </div>
+    <div class="card">
+      <h3>🕐 Timing</h3>
+      <p>Mon - Sun: 11 AM to 10 PM<br>Delivery: 11 AM to 9:30 PM<br>30 Min Delivery</p>
+    </div>
+  </div>
+
+  <!-- BOOK TABLE FORM -->
+  <div class="form-box">
+    <h2>🍽️ Book A Table</h2>
+    <input type="text" id="bookName" placeholder="Your Name">
+    <input type="text" id="bookPhone" placeholder="Phone Number">
+    <input type="date" id="bookDate">
+    <select id="bookTime">
+      <option>12:00 PM - Lunch</option>
+      <option>1:00 PM - Lunch</option>
+      <option>7:00 PM - Dinner</option>
+      <option>8:00 PM - Dinner</option>
+    </select>
+    <select id="bookPersons">
+      <option>2 Persons</option>
+      <option>4 Persons</option>
+      <option>6 Persons</option>
+      <option>8+ Persons - Family</option>
+    </select>
+    <button class="btn" onclick="bookTable()">Book Table</button>
+    <p id="bookMsg" style="color:green;font-weight:bold;margin-top:10px"></p>
+  </div>
+
+  <!-- FEEDBACK FORM -->
+  <div class="form-box">
+    <h2>💬 Send Feedback</h2>
+    <input type="text" id="feedName" placeholder="Your Name">
+    <textarea id="feedMsg" placeholder="How was your food? Tell us..." rows="4" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:8px"></textarea>
+    <br><br>
+    <button class="btn" onclick="sendFeedback()">Send Feedback</button>
+    <p id="feedResult" style="color:green;font-weight:bold;margin-top:10px"></p>
+  </div>
+</div>
+
+<footer><p>© 2026 TastyBite | Made by Rohit </p></footer>
+<script src="script.js"></script>
+</body>
+</html>

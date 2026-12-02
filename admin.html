@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - TastyBite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">🍽️ TastyBite - Admin</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart <span id="cartCount">0</span></a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+    <a href="admin.html">Admin</a>
+    
+  </nav>
+</header>
+
+<div class="container">
+  <h1>Admin Dashboard</h1>
+  <p>Manage orders, menu & customers</p>
+
+  <!-- STATS -->
+  <div class="menu-grid">
+    <div class="card" style="text-align:center">
+      <h2 id="totalOrders">0</h2>
+      <p>Total Orders</p>
+    </div>
+    <div class="card" style="text-align:center">
+      <h2 id="totalRevenue">Rs 0</h2>
+      <p>Total Revenue</p>
+    </div>
+    <div class="card" style="text-align:center">
+      <h2>7</h2>
+      <p>Total Dishes</p>
+    </div>
+    <div class="card" style="text-align:center">
+      <h2>4.8 ⭐</h2>
+      <p>Average Rating</p>
+    </div>
+  </div>
+
+  <!-- ORDERS LIST -->
+  <div class="form-box">
+    <h2>Recent Orders</h2>
+    <div id="adminOrders">
+      <p>No orders yet. Cart se order karke yahan dekho.</p>
+    </div>
+    <button class="btn" onclick="loadAdminOrders()">Refresh Orders</button>
+  </div>
+
+  <!-- ADD DISH -->
+  <div class="form-box">
+    <h2>Add New Dish</h2>
+    <input type="text" id="newDishName" placeholder="Dish Name - Eg. Chole Bhature">
+    <input type="number" id="newDishPrice" placeholder="Price - Eg. 150">
+    <select id="newDishCat">
+      <option value="starter">Starter</option>
+      <option value="main">Main Course</option>
+      <option value="south">South Indian</option>
+      <option value="dessert">Dessert</option>
+    </select>
+    <button class="btn" onclick="addDish()">Add Dish</button>
+    <p id="dishMsg" style="color:green;font-weight:bold;margin-top:10px"></p>
+  </div>
+
+  <!-- BOOKINGS -->
+  <div class="form-box">
+    <h2>Table Bookings</h2>
+    <div id="adminBookings">
+      <p>No bookings yet. Contact page se book karke dekho.</p>
+    </div>
+    <button class="btn" onclick="loadBookings()" style="background:white;color:#2e7d32">View Bookings</button>
+  </div>
+</div>
+
+<footer><p>© 2026 TastyBite Admin | Made by Rohit</p></footer>
+<script src="script.js"></script>
+<script>loadAdminOrders(); loadBookings();</script>
+</body>
+</html>

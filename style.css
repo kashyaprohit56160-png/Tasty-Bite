@@ -1,0 +1,190 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f7f7f7;
+  color:#333;
+}
+
+/* HEADER */
+header{
+  background:#2e7d32;
+  color:white;
+  padding:15px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+.logo{
+  font-size:24px;
+  font-weight:bold;
+}
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:15px;
+  font-weight:bold;
+  font-size:14px;
+}
+nav a:hover{
+  color:#ffeb3b;
+}
+#cartCount{
+  background:#ff5722;
+  color:white;
+  padding:2px 7px;
+  border-radius:50%;
+  font-size:12px;
+}
+
+/* CONTAINER */
+.container{
+  max-width:1100px;
+  margin:20px auto;
+  padding:0 15px;
+}
+.container h1{
+  margin-bottom:5px;
+  color:#2e7d32;
+}
+.container p{
+  margin-bottom:15px;
+  color:#666;
+}
+
+/* HERO - HOME PAGE */
+.hero{
+  background:#2e7d32;
+  color:white;
+  text-align:center;
+  padding:50px 20px;
+  border-radius:12px;
+  margin-bottom:20px;
+}
+.hero h1{
+  color:white;
+  font-size:36px;
+}
+.hero p{
+  color:#e8f5e9;
+}
+
+/* BUTTON */
+.btn{
+  background:#2e7d32;
+  color:white;
+  border:none;
+  padding:10px 18px;
+  border-radius:8px;
+  cursor:pointer;
+  text-decoration:none;
+  display:inline-block;
+  font-weight:bold;
+  margin-top:5px;
+}
+.btn:hover{
+  background:#1b5e20;
+}
+
+/* MENU GRID + CARD */
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+  gap:20px;
+}
+.card{
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+  padding-bottom:15px;
+  text-align:center;
+}
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+.card h3{
+  margin:10px 0 5px;
+  font-size:18px;
+}
+.card p{
+  margin:5px 10px;
+  font-size:14px;
+}
+
+/* FORM BOX - LOGIN / CONTACT / PAYMENT */
+.form-box{
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+  margin-bottom:20px;
+}
+.form-box h2{
+  margin-bottom:12px;
+  color:#2e7d32;
+}
+input, textarea, select{
+  width:100%;
+  padding:11px;
+  margin-bottom:12px;
+  border:1px solid #ddd;
+  border-radius:8px;
+  font-size:15px;
+  outline:none;
+}
+input:focus, textarea:focus{
+  border-color:#2e7d32;
+}
+
+/* TABLE - CART / ADMIN */
+table{
+  width:100%;
+  border-collapse:collapse;
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+}
+table th{
+  background:#2e7d32;
+  color:white;
+  padding:12px;
+  text-align:left;
+}
+table td{
+  padding:12px;
+  border-bottom:1px solid #eee;
+}
+
+/* FOOTER */
+footer{
+  background:#222;
+  color:white;
+  text-align:center;
+  padding:20px;
+  margin-top:30px;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  header{
+    flex-direction:column;
+    gap:10px;
+  }
+  nav a{
+    margin:5px;
+    display:inline-block;
+  }
+  .hero h1{
+    font-size:26px;
+  }
+}

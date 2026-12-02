@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment - TastyBite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">🍽️ TastyBite</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart <span id="cartCount">0</span></a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+    <a href="admin.html">Admin</a>
+    
+  </nav>
+</header>
+
+<div class="container" style="max-width:550px">
+  <h1>Payment</h1>
+  <p>Pay securely via UPI / Card / Cash</p>
+
+  <!-- ORDER SUMMARY -->
+  <div class="form-box">
+    <h2>Order Summary</h2>
+    <div id="payItems"><p>Loading...</p></div>
+    <hr>
+    <h3>Total To Pay: <b id="payTotal">Rs 0</b></h3>
+  </div>
+
+  <!-- UPI PAYMENT -->
+  <div class="form-box" style="text-align:center">
+    <h2>Pay via UPI</h2>
+    <p>Scan this QR in GPay / PhonePe / Paytm</p>
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=tastybites@okhdfcbank&pn=TastyBite&cu=INR" alt="UPI QR" style="width:200px;border:2px solid #2e7d32;border-radius:10px">
+    <p><b>UPI ID:</b> tastybites@okhdfcbank</p>
+    <p style="font-size:13px;color:#777">QR scan karke payment karo, fir neeche UTR daalo</p>
+    <input type="text" id="utr" placeholder="Enter UTR / Transaction ID - Eg. 123456789012" style="text-align:center">
+    <button class="btn" onclick="confirmPayment()" style="width:100%">I Have Paid - Confirm</button>
+    <p id="payMsg" style="color:green;font-weight:bold;margin-top:10px"></p>
+  </div>
+
+  <!-- CARD PAYMENT -->
+  <div class="form-box">
+    <h2>Pay via Card</h2>
+    <input type="text" placeholder="Card Number - 1234 5678 9012 3456">
+    <input type="text" placeholder="Name on Card">
+    <div style="display:flex;gap:10px">
+      <input type="text" placeholder="MM/YY">
+      <input type="text" placeholder="CVV">
+    </div>
+    <button class="btn" onclick="alert('Card Payment Demo - Success!')" style="width:100%;background:#333">Pay with Card</button>
+  </div>
+
+  <div class="form-box" style="text-align:center">
+    <p>Cash on Delivery bhi available hai</p>
+    <a href="cart.html" class="btn" style="background:white;color:#2e7d32">← Back to Cart</a>
+  </div>
+</div>
+
+<footer><p>© 2026 TastyBite | Made by Rohit </p></footer>
+<script src="script.js"></script>
+<script>showPayment();</script>
+</body>
+</html>

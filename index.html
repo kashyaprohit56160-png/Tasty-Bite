@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TastyBite - Veg Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">🍽️ TastyBite</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart <span id="cartCount">0</span></a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+    <a href="admin.html">Admin</a>
+    
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Fresh, Tasty & Pure Veg Food</h1>
+  <p>Paneer, Dosa, Biryani, Dal Tadka & More - Made with Love</p>
+  <a href="menu.html" class="btn">View Menu</a>
+  <a href="contact.html" class="btn" style="background:white;color:#2e7d32;margin-left:10px">Book Table</a>
+  <p style="margin-top:15px;font-size:14px">⭐ 4.8 Rating | 🚚 30 Min Delivery | 🟢 Pure Veg</p>
+</section>
+
+<div class="container">
+  <h2>Popular Dishes</h2>
+  <div class="menu-grid">
+    <div class="card">
+      <img src="assets/paneer.jpg" alt="Paneer Tikka">
+      <h3>Paneer Tikka</h3>
+      <p>Spicy grilled paneer with mint chutney</p>
+      <p><b>Rs 180</b> ⭐ 4.8</p>
+      <button class="btn" onclick="addToCart('Paneer Tikka',180)">Add to Cart</button>
+    </div>
+    <div class="card">
+      <img src="assets/masala-dosa.jpg" alt="Masala Dosa">
+      <h3>Masala Dosa</h3>
+      <p>Crispy dosa with aloo masala & sambar</p>
+      <p><b>Rs 120</b> ⭐ 4.9</p>
+      <button class="btn" onclick="addToCart('Masala Dosa',120)">Add to Cart</button>
+    </div>
+    <div class="card">
+      <img src="assets/biryani.jpg" alt="Veg Biryani">
+      <h3>Veg Biryani</h3>
+      <p>Fragrant basmati rice with veggies & raita</p>
+      <p><b>Rs 190</b> ⭐ 4.7</p>
+      <button class="btn" onclick="addToCart('Veg Biryani',190)">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="form-box" style="text-align:center;margin-top:30px">
+    <h2>Why TastyBite?</h2>
+    <p>✅ 100% Pure Veg &nbsp; | &nbsp; ✅ Fresh Ingredients &nbsp; | &nbsp; ✅ Fast Delivery</p>
+    <a href="menu.html" class="btn">Order Now</a>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 TastyBite | Made by Rohit </p>
+  <p><a href="assets.html" style="color:white">All Images</a> | <a href="about.html" style="color:white">About</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

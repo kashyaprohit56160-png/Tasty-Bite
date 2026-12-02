@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart - TastyBite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">🍽️ TastyBite</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart <span id="cartCount">0</span></a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+    <a href="admin.html">Admin</a>
+    
+  </nav>
+</header>
+
+<div class="container">
+  <h1>Your Cart</h1>
+  <p>Check your order before checkout</p>
+
+  <!-- CART ITEMS YAHAN AAYENGE -->
+  <div class="cart-box" id="cartItems">
+    <p>Loading cart...</p>
+  </div>
+
+  <!-- BILL -->
+  <div class="form-box">
+    <h3>Bill Details</h3>
+    <p>Items Total: <b id="itemsTotal">Rs 0</b></p>
+    <p>Delivery: <b>Rs 30</b></p>
+    <p>GST (5%): <b id="gst">Rs 0</b></p>
+    <hr>
+    <h3>To Pay: <b id="grandTotal">Rs 0</b></h3>
+
+    <h3 style="margin-top:20px">Delivery Address</h3>
+    <input type="text" id="custName" placeholder="Your Full Name">
+    <input type="text" id="custPhone" placeholder="Phone Number - 98765 43210">
+    <input type="text" id="custAddress" placeholder="Full Address - Area, Ahmedabad">
+
+    <h3>Payment Method</h3>
+    <label><input type="radio" name="pay" value="UPI" checked> UPI - GPay / PhonePe</label><br>
+    <label><input type="radio" name="pay" value="Cash on Delivery"> Cash on Delivery</label><br><br>
+
+    <button class="btn" onclick="placeOrder()">Place Order</button>
+    <button class="btn" onclick="clearCart()" style="background:red;margin-top:10px">Clear Cart</button>
+    <p id="orderMsg" style="color:green;font-weight:bold;margin-top:10px"></p>
+
+    <a href="payment.html" class="btn" style="display:block;text-align:center;margin-top:10px;background:white;color:#2e7d32">Go to Payment Page →</a>
+  </div>
+
+  <a href="menu.html" class="btn" style="background:white;color:#2e7d32;margin-top:15px">← Continue Shopping</a>
+</div>
+
+<footer><p>© 2026 TastyBite | Made by Rohit </p></footer>
+<script src="script.js"></script>
+<script>showCart();</script>
+</body>
+</html>

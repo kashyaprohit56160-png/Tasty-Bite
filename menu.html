@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - TastyBite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">🍽️ TastyBite</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart <span id="cartCount">0</span></a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+    <a href="admin.html">Admin</a>
+    
+  </nav>
+</header>
+
+<div class="container">
+  <h1>Our Menu</h1>
+  <p>100% Pure Veg - Sab kuch Rs 200 ke andar</p>
+
+  <!-- FILTER BUTTONS -->
+  <div style="text-align:center;margin-bottom:20px">
+    <button class="btn" onclick="filterMenu('all')">All</button>
+    <button class="btn" onclick="filterMenu('starter')" style="background:white;color:#2e7d32">Starter</button>
+    <button class="btn" onclick="filterMenu('main')" style="background:white;color:#2e7d32">Main Course</button>
+    <button class="btn" onclick="filterMenu('south')" style="background:white;color:#2e7d32">South Indian</button>
+    <button class="btn" onclick="filterMenu('dessert')" style="background:white;color:#2e7d32">Dessert</button>
+  </div>
+
+  <div class="menu-grid" id="menuGrid">
+
+    <div class="card" data-cat="main">
+      <img src="assets/paneer.jpg" alt="Paneer">
+      <h3>Paneer Butter Masala</h3>
+      <p>Creamy paneer, butter, tomato gravy</p>
+      <p><b>Rs 180</b> | ⭐ 4.9</p>
+      <button class="btn" onclick="addToCart('Paneer Butter Masala',180)">Add to Cart</button>
+    </div>
+
+    <div class="card" data-cat="main">
+      <img src="assets/biryani.jpg" alt="Biryani">
+      <h3>Veg Biryani</h3>
+      <p>Basmati rice, veg, raita ke saath</p>
+      <p><b>Rs 150</b> | ⭐ 4.8</p>
+      <button class="btn" onclick="addToCart('Veg Biryani',150)">Add to Cart</button>
+    </div>
+
+    <div class="card" data-cat="south">
+      <img src="assets/masala-dosa.jpg" alt="Dosa">
+      <h3>Masala Dosa</h3>
+      <p>Crispy dosa, aloo masala, chutney</p>
+      <p><b>Rs 120</b> | ⭐ 4.9</p>
+      <button class="btn" onclick="addToCart('Masala Dosa',120)">Add to Cart</button>
+    </div>
+
+    <div class="card" data-cat="main">
+      <img src="assets/dal.jpg" alt="Dal">
+      <h3>Dal Tadka</h3>
+      <p>Yellow dal, tadka, jeera rice ke saath</p>
+      <p><b>Rs 140</b> | ⭐ 4.7</p>
+      <button class="btn" onclick="addToCart('Dal Tadka',140)">Add to Cart</button>
+    </div>
+
+    <div class="card" data-cat="starter">
+      <img src="assets/samosa.jpg" alt="Samosa">
+      <h3>Samosa - 2 Pc</h3>
+      <p>Crispy samosa, green chutney</p>
+      <p><b>Rs 40</b> | ⭐ 4.8</p>
+      <button class="btn" onclick="addToCart('Samosa - 2 Pc',40)">Add to Cart</button>
+    </div>
+
+    <div class="card" data-cat="starter">
+      <img src="assets/manchurian.jpg" alt="Manchurian">
+      <h3>Veg Manchurian</h3>
+      <p>Chinese style, spicy gravy</p>
+      <p><b>Rs 130</b> | ⭐ 4.6</p>
+      <button class="btn" onclick="addToCart('Veg Manchurian',130)">Add to Cart</button>
+    </div>
+
+    <div class="card" data-cat="dessert">
+      <img src="assets/gulabjamun.jpg" alt="Gulab Jamun">
+      <h3>Gulab Jamun - 4 Pc</h3>
+      <p>Hot gulab jamun, soft & sweet</p>
+      <p><b>Rs 80</b> | ⭐ 4.9</p>
+      <button class="btn" onclick="addToCart('Gulab Jamun - 4 Pc',80)">Add to Cart</button>
+    </div>
+
+  </div>
+</div>
+
+<footer><p>© 2026 TastyBite | Made by Rohit </p></footer>
+<script src="script.js"></script>
+</body>
+</html>
